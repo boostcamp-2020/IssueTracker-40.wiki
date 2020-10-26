@@ -21,7 +21,8 @@
 
 - Front-End
   - React.js
-    - React-router- Styled Component
+    - React-router
+    - Styled Component
 - Back-End
   - express
   - mysql / typeORM
