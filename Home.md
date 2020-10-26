@@ -2,11 +2,26 @@
 
 > Github IssueTracker Clone Project
 
+### :alarm_clock: 우리의 하루
+
+| 시간          | 활동                                   |
+| ------------- | -------------------------------------- |
+| 10:00 ~ 10:20 | 데일리 스크럼 (어제 한 일, 오늘 할 일) |
+| 10:20 ~ 12:00 | 개발                                   |
+| 12:00 ~ 13:00 | 점심 시간                              |
+| 13:00 ~ 15:00 | 개발                                   |
+| 15:00 ~ 16:00 | 노는 시간                              |
+| 16:00 ~ 18:00 | 개발                                   |
+| 18:00 ~ 19:00 | 저녁 시간                              |
+| 19:00 ~ 21:00 | 개발                                   |
+| 21:00 ~ 21:20 | 팀 회고                                |
+| 21:20 ~ 00:00 | Free                                   |
+
 ### 👨‍💻 기술 스택
 
 - Front-End
   - React.js
-     - React-router- Styled Component
+    - React-router- Styled Component
 - Back-End
   - express
   - mysql / typeORM
