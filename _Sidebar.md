@@ -1,7 +1,7 @@
 ## Team 40
-* [개요](https://github.com/boostcamp-2020/IssueTracker-40/wiki/home)
-* [N계명](https://github.com/boostcamp-2020/IssueTracker-40/wiki/N계명)
-* [Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention)
+[개요](https://github.com/boostcamp-2020/IssueTracker-40/wiki/home) <br/>
+[N계명](https://github.com/boostcamp-2020/IssueTracker-40/wiki/N계명) <br/>
+[Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention)
 ## 📖 회의록
 <details>
     <summary>Week 1</summary>
@@ -12,3 +12,4 @@
 </details>
 
 ## 의견 공유
+[실용적인 리액트 테스트 전략](https://velog.io/@sdong001/%EC%8B%A4%EC%9A%A9%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
