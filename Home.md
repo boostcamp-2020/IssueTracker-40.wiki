@@ -2,7 +2,7 @@
 
 > Github IssueTracker Clone Project
 
-### :man_technologist: 기술 스택
+### 👨‍💻 기술 스택
 
 - Front-End
   - React.js
