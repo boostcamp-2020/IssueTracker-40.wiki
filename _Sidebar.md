@@ -5,7 +5,7 @@
 
 ## 🔖 문서
 [API 설계]() <br />
-[DB 설계]()
+[DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84)
 
 ## 📝 회의록
 <details>
