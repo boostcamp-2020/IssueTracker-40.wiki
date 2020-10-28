@@ -4,7 +4,7 @@
 [Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention)
 
 ## 🔖 문서
-[API 설계]() <br />
+[API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
 [DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84)
 
 ## 📝 회의록
