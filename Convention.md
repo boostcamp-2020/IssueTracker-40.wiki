@@ -1,13 +1,28 @@
 ## Code Convention
-### Prettier, ESLint
-- 해당 설정을 통해 기계적인 실수를 잡는다
-### 네이밍
-- 변수이름은 명확한 개념을 나타내고 서술형으로 작성
-- 자주 사용되는 다른 의미를 가진 단어는 피한다
-- const, let을 사용하여 변수 타입을 선언한다
+#### 공통
+- Prettier, ESLint을 통해 기계적인 실수를 잡는다
+
+#### 변수 선언
+- const, let을 사용하여 변수 타입을 선언한다.
+
+#### 변수 / 함수 네이밍
+- 자주 사용되는 다른 의미를 가진 단어는 피한다.
+- const, let을 사용하여 변수 타입을 선언한다.
+- 변수이름은 명확한 개념을 나타내고 서술형으로 작성한다
+
+#### 함수 내부 규칙
+- export를 할 때 default를 쓰지 않는다
+     ```js
+     const sayHello();
+     const sayHello2();
+     export { sayHello, sayHello2 };
+     ```
+
+#### 파일 네이밍
+- 케밥 케이스를 통한 파일 이름 선정
 
 ## Commit Convention
-### Udacity Commit Message Style
+#### Udacity Commit Message Style
 - [참조](http://udacity.github.io/git-styleguide/)
-### [FE], [BE] 태그 붙이기
+#### [FE], [BE] 태그 붙이기
 - 예시) feat: [FE] 제목
