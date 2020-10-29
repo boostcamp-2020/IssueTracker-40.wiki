@@ -35,7 +35,7 @@
 
 </details>
 
-## :soccer: 우리들의 즐거운 추억
+## :soccer: 우리의 즐거운 추억
 
 [진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D) <br/>
 [불꽃건홍당](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EA%B1%B4%ED%99%8D%EB%8B%B9)
