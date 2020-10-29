@@ -44,7 +44,8 @@
 [불꽃건홍당](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EA%B1%B4%ED%99%8D%EB%8B%B9)<br/>
 [대못 갓우진](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EB%8C%80%EB%AA%BB%EC%A2%8C-%EA%B0%93%EC%9A%B0%EC%A7%84) <br/>
 [의자왕 김도호](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%9D%98%EC%9E%90%EC%99%95-%EA%B9%80%EB%8F%84%ED%98%B8) <br/>
-[랜선 비어타임](https://github.com/boostcamp-2020/IssueTracker-40/wiki/201027-%EB%9E%9C%EC%84%A0-%EB%B9%84%EC%96%B4%ED%83%80%EC%9E%84)
+[랜선 비어타임](https://github.com/boostcamp-2020/IssueTracker-40/wiki/201027-%EB%9E%9C%EC%84%A0-%EB%B9%84%EC%96%B4%ED%83%80%EC%9E%84) <br/>
+[우리는 화가](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%ED%99%94%EA%B0%80)
 
 ## 💬 기술 공유
 
