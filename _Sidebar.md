@@ -1,7 +1,8 @@
 ## 🐌 Team 40
 [개요](https://github.com/boostcamp-2020/IssueTracker-40/wiki/home) <br/>
 [N계명](https://github.com/boostcamp-2020/IssueTracker-40/wiki/N계명) <br/>
-[Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention)
+[Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention) <br/>
+[진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D)
 
 ## 🔖 문서
 [API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
