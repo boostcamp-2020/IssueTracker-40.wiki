@@ -7,7 +7,8 @@
 
 ## 🔖 문서
 [API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
-[DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84)
+[DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84) <br />
+[백엔드 환경변수 가이드](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## 📝 회의록
 <details>
