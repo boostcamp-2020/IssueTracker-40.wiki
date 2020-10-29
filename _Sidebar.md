@@ -1,16 +1,17 @@
 ## 🐌 Team 40
+
 [개요](https://github.com/boostcamp-2020/IssueTracker-40/wiki/home) <br/>
 [N계명](https://github.com/boostcamp-2020/IssueTracker-40/wiki/N계명) <br/>
 [Convention](https://github.com/boostcamp-2020/IssueTracker-40/wiki/Convention) <br/>
-[진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D) <br/>
-[불꽃건홍당](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EA%B1%B4%ED%99%8D%EB%8B%B9)
 
 ## 🔖 문서
+
 [API 설계](https://app.swaggerhub.com/apis-docs/issueTrack/issueTracker/1.0.0#/) <br />
 [DB 설계](https://github.com/boostcamp-2020/IssueTracker-40/wiki/DB-%EC%84%A4%EA%B3%84) <br />
 [백엔드 환경변수 가이드](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## 📝 회의록
+
 <details>
     <summary>Week 1</summary>
     <ul>
@@ -21,15 +22,25 @@
     </ul>
 
 </details>
+
 <details>
     <summary>Week 2</summary>
 
+
 </details>
+
 <details>
     <summary>Week 3</summary>
 
+
 </details>
 
+## :soccer: 우리들의 즐거운 추억
+
+[진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D) <br/>
+[불꽃건홍당](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EA%B1%B4%ED%99%8D%EB%8B%B9)
+
 ## 💬 기술 공유
+
 [실용적인 리액트 테스트 전략](https://velog.io/@sdong001/%EC%8B%A4%EC%9A%A9%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)</br>
 [Squash & Merge](https://playinlion.tistory.com/32)
