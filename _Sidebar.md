@@ -40,6 +40,7 @@
 
 [진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D) <br/>
 [불꽃건홍당](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EA%B1%B4%ED%99%8D%EB%8B%B9)
+[랜선 비어타임](https://github.com/boostcamp-2020/IssueTracker-40/wiki/201027-%EB%9E%9C%EC%84%A0-%EB%B9%84%EC%96%B4%ED%83%80%EC%9E%84)
 
 ## 💬 기술 공유
 
