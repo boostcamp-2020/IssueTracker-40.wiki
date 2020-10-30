@@ -5,6 +5,8 @@
 ### 발표는 갓우진!
 ![발표자](https://user-images.githubusercontent.com/33643752/97590160-aea24a80-1a41-11eb-9e6e-0ddf40a4f47f.PNG)
 
+### :hammer: 서버 구조
+![cloudFlow](https://user-images.githubusercontent.com/33643752/97655197-de843900-1aa7-11eb-93f2-9bacf3b86e1b.png)
 
 ### ⏰  우리의 하루
 
