@@ -33,6 +33,7 @@
     <summary>Week 2</summary>
     <ul>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201102)'>회의록(201102)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201103)'>회의록(201103)</a></li>
     </ul>
 </details>
 
