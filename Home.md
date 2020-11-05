@@ -2,8 +2,8 @@
 
 > Github IssueTracker Clone Project
 
-### 발표는 갓우진!
-![발표자](https://user-images.githubusercontent.com/33643752/97590160-aea24a80-1a41-11eb-9e6e-0ddf40a4f47f.PNG)
+### 발표는 진혁쿠!
+![image](https://user-images.githubusercontent.com/33643752/98253892-f33c6180-1fbe-11eb-82f2-f49304b12264.png)
 
 ### 🏃 주간 활동
 | Week1         | 활동                                   |
