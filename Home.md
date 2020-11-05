@@ -2,7 +2,7 @@
 
 > Github IssueTracker Clone Project
 
-### 발표는 진혁쿠!
+### 발표는 진혀쿠!
 ![image](https://user-images.githubusercontent.com/33643752/98253892-f33c6180-1fbe-11eb-82f2-f49304b12264.png)
 
 ### 🏃 주간 활동
