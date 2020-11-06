@@ -38,7 +38,7 @@
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201105)'>회의록(201105)</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(201106)'>회의록(201106)</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98(201106)'>피어세션(201106)</a></li>
-        <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/2%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0%EB%A1%9D(201106)'>회고(201106)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/2%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0%EB%A1%9D(201106)'>2주차회고록(201106)</a></li>
     </ul>
 </details>
 
