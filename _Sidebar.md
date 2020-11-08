@@ -48,6 +48,8 @@
 
 </details>
 
+## 🤝 합의안
+
 ## :soccer: 우리의 즐거운 추억
 
 [진혁 어록](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%A7%84%ED%98%81%EC%96%B4%EB%A1%9D) <br/>
@@ -56,8 +58,6 @@
 [의자왕 김도호](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%9D%98%EC%9E%90%EC%99%95-%EA%B9%80%EB%8F%84%ED%98%B8) <br/>
 [랜선 비어타임](https://github.com/boostcamp-2020/IssueTracker-40/wiki/201027-%EB%9E%9C%EC%84%A0-%EB%B9%84%EC%96%B4%ED%83%80%EC%9E%84) <br/>
 [우리는 화가](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%ED%99%94%EA%B0%80)
-
-## 🤝 합의안
 
 ## 💬 기술 공유
 
