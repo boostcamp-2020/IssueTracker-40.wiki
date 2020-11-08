@@ -49,6 +49,7 @@
 </details>
 
 ## 🤝 합의안
+[마크다운 저장 방식](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4-%EB%AC%B8%EC%84%9C-%EC%A0%80%EC%9E%A5-%EB%B0%A9%EC%8B%9D-(20201108)) <br/>
 
 ## :soccer: 우리의 즐거운 추억
 
