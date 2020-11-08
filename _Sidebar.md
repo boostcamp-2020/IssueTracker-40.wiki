@@ -57,6 +57,8 @@
 [랜선 비어타임](https://github.com/boostcamp-2020/IssueTracker-40/wiki/201027-%EB%9E%9C%EC%84%A0-%EB%B9%84%EC%96%B4%ED%83%80%EC%9E%84) <br/>
 [우리는 화가](https://github.com/boostcamp-2020/IssueTracker-40/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%ED%99%94%EA%B0%80)
 
+## 🤝 합의안
+
 ## 💬 기술 공유
 
 [실용적인 리액트 테스트 전략](https://velog.io/@sdong001/%EC%8B%A4%EC%9A%A9%EC%A0%81%EC%9D%B8-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)</br>
