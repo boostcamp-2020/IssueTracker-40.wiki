@@ -44,8 +44,9 @@
 
 <details>
     <summary>Week 3</summary>
-
-
+    <ul>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-40/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-(201109)'>회의록(201109)</a></li>
+    </ul>
 </details>
 
 ## 🤝 합의안
